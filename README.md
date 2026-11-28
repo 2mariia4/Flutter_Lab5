@@ -1,17 +1,24 @@
-# slot_machine_trafimova
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+**ФИО:** Трафимова Мария Алексеевна
+**Группа:** ИСП-242
 
-## Getting Started
+## Что изучили
 
-This project is a starting point for a Flutter application.
+Как работает `StatefulWidget`: разделение на сам виджет и класс `State`, который хранит изменяемые данные. Как `setState()` сигнализирует о необходимости перерисовать UI с новыми значениями. Как переключать картинки через `pubspec.yamal` и загружать их через `Image.asset()`
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Финальное приложение](img/step4_trafimova.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция к запуску
+
+1. Клонировать репозиторий:
+```bash
+git clone https://github.com/2mariia4/Flutter_Lab5.git
+cd Flutter_Lab5
+```
+2. Установить зависимости
+`flutter pub get`
+3. Запустить приложение:
+`flutter run -d chrome`
