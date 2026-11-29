@@ -2,9 +2,11 @@
 Простое Flutter-приложение - симулятор казино. Крути барабаны, собирай одинаковые символы и выигрывай монеты!
 
 ## Скриншоты
-![Главный экран](steps/main_screen.png)
-![Победа](steps/win.png)
-![Монеты закончились](steps/no_coins.png)
+
+|Главный экран|Победа|Монеты закончились|
+|:-----------:|:----:|:----------------:|
+|![](steps/main_screen.png)|![](steps/win.png)|![](steps/no_coins.png)|
+
 
 ## Как играть
 
@@ -33,7 +35,7 @@ flutter run -d chrome
 
 ## Установка на Android
 Скачайте готовый APK:
-![app-release.apk](build/app/outputs/flutter-apk/app-release.apk)
+![app-release.apk](dist/app-release.apk)
 
 ## Технологии
 - **Flutter** 3.50.1
